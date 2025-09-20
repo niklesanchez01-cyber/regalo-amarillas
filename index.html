@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Regalo de Flores Amarillas</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>¡Un regalo especial para ti!</h1>
+        <p>Ingresa tu nombre para recibir tus flores.</p>
+        <div class="input-group">
+            <input type="text" id="nombreInput" placeholder="Escribe tu nombre aquí">
+            <button id="enviarBtn">Enviar</button>
+        </div>
+    </div>
+
+    <div id="popup" class="popup-container">
+        <div class="popup-content">
+            <span class="close-btn" id="closeBtn">&times;</span>
+            <div class="message-box">
+                <img src="floresa.jpg" alt="Flores Amarillas" class="flowers-img">
+                <h2 id="mensajePopup"></h2>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
